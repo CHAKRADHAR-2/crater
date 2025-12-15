@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+  <h1>Moon Mapped: A Human-Centered Deep Learning Journey to Uncover Lunar Craters </h1>
+  <p>"Moon Mapped" is a project that harnesses deep learning to automatically detect and map lunar craters from images of the Moon. It takes a human-centered approach by integrating expert feedback with AI predictions to improve accuracy and usability, ensuring that the crater detection process is both innovative and reliable.</p>
+
+  {% if session.get('user') %}
+    <h2>Upload Image for Prediction</h2>
+    <form action="{{ url_for('predict') }}" method="POST" enctype="multipart/form-data">
+      <br><br>
+      <input type="file" name="image" accept="image/*" required>
+      <br><br>
+      <input type="submit" value="Predict">
+    </form>
+  {% endif %}
+{% endblock %}

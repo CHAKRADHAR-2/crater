@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+  <div class="prediction-container">
+    <h2>Prediction Result</h2>
+    <img src="{{ result_image }}" alt="Prediction Result" style="max-width: 100%;">
+    <br>
+    <a href="{{ url_for('index') }}">Back to Home</a>
+  </div>
+{% endblock %}

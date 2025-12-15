@@ -1,0 +1,7 @@
+train: C:\Users\lucky\PycharmProjects\crater\train\images\..
+val: C:\Users\lucky\PycharmProjects\crater\valid\images\..
+test: C:\Users\lucky\PycharmProjects\crater\test\images\..
+
+nc: 1
+names: ['0']
+
